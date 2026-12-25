@@ -1,0 +1,57 @@
+{
+  "videos": [
+    {
+      "id": "03",
+      "caseNumber": "CASE #03",
+      "title": "How Official Data Tracks Disappearing Coastal Landmarks",
+      "category": "Investigation",
+      "date": "2026-12-18",
+      "summary": "A document-backed breakdown comparing 40 years of geological survey records, coastal erosion reports, and archived satellite maps.",
+      "youtubeUrl": "https://www.youtube.com/@NearIsTruth",
+      "pdfUrl": "resources/03.pdf",
+      "sourcesCount": 14,
+      "keySources": [
+        { "label": "Geological Survey Archive (1985–2025)", "url": "https://www.gsi.gov.in/" },
+        { "label": "Official Gazette Notice", "url": "https://egazette.gov.in/" }
+      ]
+    },
+    {
+      "id": "02",
+      "caseNumber": "CASE #02",
+      "title": "Inside the Real Records Behind India's Most Famous Ghost Village",
+      "category": "History & Mystery",
+      "date": "2026-12-05",
+      "summary": "Separating viral folklore from 19th-century administrative logs, archaeological inspection notes, and local land tax records.",
+      "youtubeUrl": "https://www.youtube.com/@NearIsTruth",
+      "pdfUrl": "resources/02.pdf",
+      "sourcesCount": 11,
+      "keySources": [
+        { "label": "ASI Inspection Summary", "url": "https://asi.nic.in/" },
+        { "label": "Historical Land Ledger Excerpt", "url": "https://archive.org/" }
+      ]
+    },
+    {
+      "id": "01",
+      "caseNumber": "CASE #01",
+      "title": "Why Most Viral Statistics Online Fall Apart When You Check the Footnotes",
+      "category": "Fact-Check",
+      "date": "2026-11-20",
+      "summary": "Step-by-step verification showing how misquoted survey margins and outdated appendices turn routine reports into viral myths.",
+      "youtubeUrl": "https://www.youtube.com/@NearIsTruth",
+      "pdfUrl": "resources/01.pdf",
+      "sourcesCount": 9,
+      "keySources": [
+        { "label": "Primary Survey Methodology PDF", "url": "https://mospi.gov.in/" }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-10",
+      "caseNumber": "CASE #02",
+      "videoTitle": "Inside the Real Records Behind India's Most Famous Ghost Village",
+      "note": "At 04:12, the on-screen graphic displayed 1828 instead of 1825 for the first district survey entry. The voiceover and downloadable proof PDF (02.pdf) reflect the accurate year, 1825.",
+      "status": "Updated in PDF"
+    }
+  ]
+}
