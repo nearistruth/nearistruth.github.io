@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work With Me — NearIsTruth</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">NearIs<span>Truth</span></a>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-label="Toggle Menu">Menu</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="who-am-i.html">Who Am I</a></li>
+        <li><a href="videos.html">Videos</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="work-with-me.html" class="nav-cta">Work With Me</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero hero-compact">
+    <div class="container">
+      <span class="eyebrow">Careers &amp; Partnerships</span>
+      <h1>Work With NearIsTruth</h1>
+      <p>Apply to join the research and production team, or inquire about brand sponsorships and collaborations.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container grid-2">
+      <!-- HIRING FORM (WEB3FORMS + HCAPTCHA) -->
+      <section class="form-card">
+        <span class="tag" style="margin-bottom: 10px;">Careers</span>
+        <h2 style="font-size: 1.45rem; margin-bottom: 6px;">Join the Team</h2>
+        <p style="color: var(--text-muted); font-size: 0.93rem; margin-bottom: 20px;">Looking for detail-obsessed editors, researchers, and designers. Share your best work directly.</p>
+
+        <form id="hiring-form" class="w3f-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="0cb70992-9b06-4d60-8b10-d3fabe8efa4a" />
+          <input type="hidden" name="subject" value="NearIsTruth — Team Application" />
+          <input type="hidden" name="from_name" value="NearIsTruth Careers" />
+          <input type="hidden" name="redirect" value="https://nearistruth.github.io/thank-you.html" />
+          <!-- Honeypot Spam Protection -->
+          <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
+
+          <div class="form-group">
+            <label for="hire-name">Full Name</label>
+            <input id="hire-name" name="name" type="text" required placeholder="Your name" />
+          </div>
+
+          <div class="form-group">
+            <label for="hire-email">Email Address</label>
+            <input id="hire-email" name="email" type="email" required placeholder="you@example.com" />
+          </div>
+
+          <div class="form-group">
+            <label for="hire-role">Role Applying For</label>
+            <select id="hire-role" name="role" required>
+              <option value="">Select a role</option>
+              <option value="Video Editor">Video Editor (Long-form / Shorts)</option>
+              <option value="Researcher & Scriptwriter">Researcher / Scriptwriter</option>
+              <option value="Motion Graphics Designer">Motion Graphics / Map Animator</option>
+              <option value="Thumbnail Designer">Thumbnail Designer</option>
+              <option value="Fact-Checker">Fact-Checker / Archivist</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="hire-portfolio">Portfolio / Drive / YouTube Link</label>
+            <input id="hire-portfolio" name="portfolio" type="url" required placeholder="https://..." />
+          </div>
+
+          <div class="form-group">
+            <label for="hire-pitch">Short Pitch (Why NearIsTruth?)</label>
+            <textarea id="hire-pitch" name="pitch" rows="4" required placeholder="Share relevant experience, turnaround speed, and expected monthly/per-project rate."></textarea>
+          </div>
+
+          <div class="h-captcha" data-sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2" style="margin-bottom: 12px;"></div>
+          <p class="captcha-error" role="alert" style="display: none; color: var(--accent); font-size: 0.86rem; font-weight: 600; margin-bottom: 12px;"></p>
+
+          <button type="submit" class="btn btn-dark" style="width: 100%;">Submit Application</button>
+        </form>
+      </section>
+
+      <!-- SPONSORSHIP FORM (WEB3FORMS + HCAPTCHA) -->
+      <section class="form-card sponsor-card">
+        <span class="tag tag-correction" style="margin-bottom: 10px;">Brand Partnerships</span>
+        <h2 style="font-size: 1.45rem; margin-bottom: 6px;">Sponsor a Video</h2>
+        <p style="color: var(--text-muted); font-size: 0.93rem; margin-bottom: 20px;">Partner with an engaged audience that values depth, accuracy, and long-form watch time.</p>
+
+        <form id="sponsor-form" class="w3f-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="0cb70992-9b06-4d60-8b10-d3fabe8efa4a" />
+          <input type="hidden" name="subject" value="NearIsTruth — Sponsorship Inquiry" />
+          <input type="hidden" name="from_name" value="NearIsTruth Sponsors" />
+          <input type="hidden" name="redirect" value="https://nearistruth.github.io/thank-you.html" />
+          <!-- Honeypot Spam Protection -->
+          <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
+
+          <div class="form-group">
+            <label for="sp-brand">Brand / Agency Name</label>
+            <input id="sp-brand" name="brand" type="text" required placeholder="Company or agency name" />
+          </div>
+
+          <div class="form-group">
+            <label for="sp-email">Work Email</label>
+            <input id="sp-email" name="email" type="email" required placeholder="partnerships@company.com" />
+          </div>
+
+          <div class="form-group">
+            <label for="sp-url">Product / Website URL</label>
+            <input id="sp-url" name="website" type="url" required placeholder="https://..." />
+          </div>
+
+          <div class="form-group">
+            <label for="sp-budget">Estimated Campaign Budget</label>
+            <select id="sp-budget" name="budget" required>
+              <option value="">Select budget range</option>
+              <option value="Under ₹50,000 / $600">Under ₹50,000 ($600)</option>
+              <option value="₹50,000 – ₹1,50,000 / $600 – $1,800">₹50,000 – ₹1,50,000 ($600 – $1,800)</option>
+              <option value="₹1,50,000+ / $1,800+">₹1,50,000+ ($1,800+)</option>
+              <option value="Multi-video / Retainer">Multi-Video Package</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="sp-brief">Campaign Brief &amp; Timeline</label>
+            <textarea id="sp-brief" name="brief" rows="4" required placeholder="Tell us about the product, target integration format (60s integration, dedicated segment, etc.), and launch window."></textarea>
+          </div>
+
+          <div class="h-captcha" data-sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2" style="margin-bottom: 12px;"></div>
+          <p class="captcha-error" role="alert" style="display: none; color: var(--accent); font-size: 0.86rem; font-weight: 600; margin-bottom: 12px;"></p>
+
+          <button type="submit" class="btn btn-proof" style="width: 100%;">Send Sponsorship Inquiry</button>
+        </form>
+      </section>
+    </div>
+
+    <!-- PROMOTION CRITERIA -->
+    <div class="container" style="margin-top: 28px;">
+      <div class="prose-card">
+        <h2>NearIsTruth Promotion Criteria</h2>
+        <p>To protect viewer trust, every sponsorship inquiry is vetted against these rules before we reply:</p>
+        <ul class="criteria-list">
+          <li><strong>No Betting, Gambling, or Unregulated Crypto:</strong> We strictly decline real-money gaming, fantasy betting apps, and speculative trading schemes.</li>
+          <li><strong>Product Verification:</strong> We only integrate tools, educational platforms, or services we have tested and verified directly.</li>
+          <li><strong>Transparent Disclosure:</strong> All paid integrations are clearly labeled in the video and description.</li>
+          <li><strong>Editorial Wall:</strong> Sponsorships cover only the dedicated ad slot—brands have zero say over research topics or documentary scripts.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">NearIs<span>Truth</span></a>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="who-am-i.html">Who Am I</a>
+          <a href="videos.html">Videos</a>
+          <a href="resources.html">Proof Archive</a>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <span>© 2026 NearIsTruth.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="https://js.hcaptcha.com/1/api.js?recaptchacompat=off" async defer></script>
+  <script>
+    document.querySelectorAll(".w3f-form").forEach((form) => {
+      const errorBox = form.querySelector(".captcha-error");
+
+      form.addEventListener("submit", (e) => {
+        const captchaField = form.querySelector('textarea[name="h-captcha-response"]');
+        if (!captchaField || !captchaField.value.trim()) {
+          e.preventDefault();
+          if (errorBox) {
+            errorBox.textContent = "Please complete the hCaptcha verification box before submitting.";
+            errorBox.style.display = "block";
+          }
+          return;
+        }
+        if (errorBox) {
+          errorBox.style.display = "none";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
